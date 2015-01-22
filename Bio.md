@@ -7,15 +7,31 @@ Quickly developing good rapport with a diverse client.
 Hard worker and Organized to handle a variety of tasks and responsibilities simultaneously and effectively.
 
 ## Education
-Eastern Washington University
+######  Eastern Washington University
 
 ## Experiences
-*Worked at Wal-Mart
-*Smithfield Food (John Morrell)
-*Eagle Point Apartment
+#####Worked at: 
+
+Wal-Mart.
+
+Smithfield Food (John Morrell).
+
+Eagle Point Apartment.
 
 ## Skills
-Knowledge with Microsoft word, Excel, PowerPoint, Outlook, Publisher and also
+Knowledge with 
+
+Microsoft word,
+
+Excel, 
+
+PowerPoint, 
+
+Outlook, 
+
+Publisher 
+
+Also
 Adobe Photoshop CS6, and Adobe Illustrator CS6.
 and i also have Knowledge of electronic devices such as
 Tablet, Computer, Phone, Audio devices, and Cameras,Tvs
